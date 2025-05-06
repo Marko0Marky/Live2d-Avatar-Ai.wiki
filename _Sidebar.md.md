@@ -1,0 +1,17 @@
+# 📚 Wiki Navigation
+
+- [Home](Home.md)
+- [About Me](About-Me.md)
+- [Projects](Projects.md)
+  - [Live2D Avatar AI Agent](Projects/Live2D-Avatar-AI-Agent.md)
+  - [Heim's Syntrometric Theory Visualizer](Projects/Heims-Syntrometric-Theory-Visualizer.md)
+- [Research](Research.md)
+  - [Syntrometry Framework](Research/Syntrometry-Framework.md)
+  - [Theoretical Physics Behind My Work](Research/Theoretical-Physics-Behind-My-Work.md)
+- [Technologies](Technologies.md)
+  - [PyTorch and TensorFlow.js](Technologies/PyTorch-and-TensorFlow.js.md)
+  - [Live2D Cubism SDK](Technologies/Live2D-Cubism-SDK.md)
+  - [Three.js and WebGL](Technologies/Three.js-and-WebGL.md)
+- [Architecture Diagrams](Architecture-Diagrams.md)
+- [Installation Guide](Installation-Guide.md)
+- [Contact](Contact.md)
